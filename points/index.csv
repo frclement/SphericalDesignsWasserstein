@@ -1,0 +1,114 @@
+file,kind,d,t_or_degree,points,directions_per_copy,check_error,used_for,energy
+designs/design_d10_t3_N26.txt,antipodal t-design,10,3,26,13,6.9e-17,not used in the paper,
+designs/design_d10_t5_N174.txt,antipodal t-design,10,5,174,87,2.4e-17,"Rot. 5-design, d = 10 (not in the paper)",
+designs/design_d20_t3_N46.txt,antipodal t-design,20,3,46,23,4.8e-16,not used in the paper,
+designs/design_d20_t5_N956.txt,antipodal t-design,20,5,956,478,1.5e-17,"Rot. 5-design, d = 20",
+designs/design_d3_t11_N70.txt,antipodal t-design,3,11,70,35,9.7e-17,"Rot. 11-design, d = 3",
+designs/design_d3_t5_N20.txt,antipodal t-design,3,5,20,10,8.3e-17,design_errors_d3 table (the benches use the dodecahedron),
+designs/design_d3_t7_N32.txt,antipodal t-design,3,7,32,16,3.6e-15,"Rot. 7-design, d = 3",
+designs/design_d4_t5_N32.txt,antipodal t-design,4,5,32,16,1.2e-15,"Rot. 5-design, d = 4; design_errors_d4 table",
+designs/design_d4_t7_N64.txt,antipodal t-design,4,7,64,32,1.3e-15,"Rot. 7-design, d = 4",
+designs/design_d50_t3_N106.txt,antipodal t-design,50,3,106,53,2.3e-15,not used in the paper,
+designs/design_d5_t3_N16.txt,antipodal t-design,5,3,16,8,2.8e-17,not used in the paper,
+designs/design_d5_t5_N40.txt,antipodal t-design,5,5,40,20,5.6e-17,not used in the paper,
+designs/design_d5_t5_N44.txt,antipodal t-design,5,5,44,22,1.8e-15,"Rot. 5-design, d = 5",
+designs/design_d5_t7_N114.txt,antipodal t-design,5,7,114,57,4.2e-17,"Rot. 7-design, d = 5",
+designs/design_d7_t5_N82.txt,antipodal t-design,7,5,82,41,2.8e-17,"Rot. 5-design, d = 7",
+designs/design_d7_t7_N320.txt,antipodal t-design,7,7,320,160,1.7e-17,"Rot. 7-design, d = 7",
+designs/design_d8_t5_N106.txt,antipodal t-design,8,5,106,53,2.1e-17,"Rot. 5-design, d = 8",
+designs/design_d8_t7_N502.txt,antipodal t-design,8,7,502,251,2.6e-16,"Rot. 7-design, d = 8",
+ahrens_beylkin/ahrens_beylkin_N5.txt,Ahrens-Beylkin quadrature (x y z w),3,5,12,6,3.1e-16,not used in the paper,
+ahrens_beylkin/ahrens_beylkin_N6.txt,Ahrens-Beylkin quadrature (x y z w),3,6,32,16,2.1e-15,not used in the paper,
+ahrens_beylkin/ahrens_beylkin_N7.txt,Ahrens-Beylkin quadrature (x y z w),3,7,32,16,2.1e-15,not used in the paper,
+ahrens_beylkin/ahrens_beylkin_N8.txt,Ahrens-Beylkin quadrature (x y z w),3,8,32,16,2.1e-15,not used in the paper,
+ahrens_beylkin/ahrens_beylkin_N14.txt,Ahrens-Beylkin quadrature (x y z w),3,14,72,72,3.0e-15,not used in the paper,
+ahrens_beylkin/ahrens_beylkin_N15.txt,Ahrens-Beylkin quadrature (x y z w),3,15,92,46,2.5e-15,"Ahrens-Beylkin, L = 128",
+ahrens_beylkin/ahrens_beylkin_N16.txt,Ahrens-Beylkin quadrature (x y z w),3,16,132,132,3.8e-15,loaded and rejected (too many nodes) for L = 128,
+ahrens_beylkin/ahrens_beylkin_N17.txt,Ahrens-Beylkin quadrature (x y z w),3,17,132,132,3.8e-15,loaded and rejected (too many nodes) for L = 128,
+ahrens_beylkin/ahrens_beylkin_N18.txt,Ahrens-Beylkin quadrature (x y z w),3,18,132,132,3.4e-15,loaded and rejected (too many nodes) for L = 128,
+ahrens_beylkin/ahrens_beylkin_N26.txt,Ahrens-Beylkin quadrature (x y z w),3,26,252,252,3.5e-14,"Ahrens-Beylkin, L = 256",
+ahrens_beylkin/ahrens_beylkin_N38.txt,Ahrens-Beylkin quadrature (x y z w),3,38,512,512,1.7e-14,"Ahrens-Beylkin, L = 512",
+ahrens_beylkin/ahrens_beylkin_N53.txt,Ahrens-Beylkin quadrature (x y z w),3,53,972,972,1.4e-13,"Ahrens-Beylkin, L = 1024",
+ahrens_beylkin/ahrens_beylkin_N54.txt,Ahrens-Beylkin quadrature (x y z w),3,54,1032,1032,7.7e-14,loaded and rejected (too many nodes) for L = 1024,
+ahrens_beylkin/ahrens_beylkin_N76.txt,Ahrens-Beylkin quadrature (x y z w),3,76,1992,1992,1.1e-13,"Ahrens-Beylkin, L = 2048",
+ahrens_beylkin/ahrens_beylkin_N77.txt,Ahrens-Beylkin quadrature (x y z w),3,77,2052,2052,1.4e-13,loaded and rejected (too many nodes) for L = 2048,
+riesz/riesz_s1_d3_n10.txt,Riesz s=1,3,,10,10,1.1e-16,color transfer,32.716949460347145
+riesz/riesz_s1_d3_n21.txt,Riesz s=1,3,,21,21,1.1e-16,color transfer,167.6416224044167
+riesz/riesz_s1_d3_n25.txt,Riesz s=1,3,,25,25,1.1e-16,color transfer,243.81276031253367
+riesz/riesz_s1_d3_n30.txt,Riesz s=1,3,,30,30,2.2e-16,color transfer,359.6039459053471
+riesz/riesz_s1_d3_n100.txt,Riesz s=1,3,,100,100,2.2e-16,color transfer,4448.474408119447
+riesz/riesz_s1_d3_n128.txt,Riesz s=1,3,,128,128,2.2e-16,Gaussian bench and ShapeNet,7393.058452229019
+riesz/riesz_s1_d3_n256.txt,Riesz s=1,3,,256,256,2.2e-16,Gaussian bench and ShapeNet,30507.113490069627
+riesz/riesz_s1_d3_n512.txt,Riesz s=1,3,,512,512,2.2e-16,Gaussian bench and ShapeNet,124675.2518256986
+riesz/riesz_s1_d3_n1024.txt,Riesz s=1,3,,1024,1024,2.2e-16,Gaussian bench and ShapeNet,506189.968110714
+riesz/riesz_s1_d3_n2048.txt,Riesz s=1,3,,2048,2048,2.2e-16,Gaussian bench and ShapeNet,2045946.6688627014
+riesz/riesz_s1_d4_n128.txt,Riesz s=1,4,,128,128,2.2e-16,Gaussian bench,6611.213663989236
+riesz/riesz_s1_d4_n256.txt,Riesz s=1,4,,256,256,2.2e-16,Gaussian bench,26950.94578957242
+riesz/riesz_s1_d4_n512.txt,Riesz s=1,4,,512,512,2.2e-16,Gaussian bench,109080.31931039653
+riesz/riesz_s1_d4_n1024.txt,Riesz s=1,4,,1024,1024,2.2e-16,Gaussian bench,439539.78745093336
+riesz/riesz_s1_d4_n2048.txt,Riesz s=1,4,,2048,2048,2.2e-16,Gaussian bench,1766276.083829267
+riesz/riesz_s1_d5_n128.txt,Riesz s=1,5,,128,128,2.2e-16,Gaussian bench,6318.972531319094
+riesz/riesz_s1_d5_n256.txt,Riesz s=1,5,,256,256,2.2e-16,Gaussian bench,25653.36960398167
+riesz/riesz_s1_d5_n512.txt,Riesz s=1,5,,512,512,2.2e-16,Gaussian bench,103518.17012829077
+riesz/riesz_s1_d5_n1024.txt,Riesz s=1,5,,1024,1024,3.3e-16,Gaussian bench,416235.72625723085
+riesz/riesz_s1_d5_n2048.txt,Riesz s=1,5,,2048,2048,3.3e-16,Gaussian bench,1670108.625006444
+riesz/riesz_s1_d7_n128.txt,Riesz s=1,7,,128,128,2.2e-16,Gaussian bench,6075.369557921373
+riesz/riesz_s1_d7_n256.txt,Riesz s=1,7,,256,256,2.2e-16,Gaussian bench,24588.13944697215
+riesz/riesz_s1_d7_n512.txt,Riesz s=1,7,,512,512,2.2e-16,Gaussian bench,99007.82328120511
+riesz/riesz_s1_d7_n1024.txt,Riesz s=1,7,,1024,1024,2.2e-16,Gaussian bench,397520.07642839913
+riesz/riesz_s1_d7_n2048.txt,Riesz s=1,7,,2048,2048,2.2e-16,Gaussian bench,1593455.3422731
+riesz/riesz_s1_d8_n128.txt,Riesz s=1,8,,128,128,2.2e-16,Gaussian bench,6013.4456174357
+riesz/riesz_s1_d8_n256.txt,Riesz s=1,8,,256,256,2.2e-16,Gaussian bench,24314.780539968775
+riesz/riesz_s1_d8_n512.txt,Riesz s=1,8,,512,512,2.2e-16,Gaussian bench,97879.41277115615
+riesz/riesz_s1_d8_n1024.txt,Riesz s=1,8,,1024,1024,2.2e-16,Gaussian bench,392859.83385491907
+riesz/riesz_s1_d8_n2048.txt,Riesz s=1,8,,2048,2048,2.2e-16,Gaussian bench,1574449.9185358766
+riesz/riesz_s1_d20_n128.txt,Riesz s=1,20,,128,128,2.2e-16,Gaussian bench,5807.546670998567
+riesz/riesz_s1_d20_n256.txt,Riesz s=1,20,,256,256,3.3e-16,Gaussian bench,23428.34921486122
+riesz/riesz_s1_d20_n512.txt,Riesz s=1,20,,512,512,2.2e-16,Gaussian bench,94138.80295976088
+riesz/riesz_s1_d20_n1024.txt,Riesz s=1,20,,1024,1024,3.3e-16,Gaussian bench,377490.705826654
+riesz/riesz_s1_d20_n2048.txt,Riesz s=1,20,,2048,2048,3.3e-16,Gaussian bench,1511921.4218197935
+riesz/riesz_s1_d50_n128.txt,Riesz s=1,50,,128,128,2.2e-16,Gaussian bench,5743.639158657706
+riesz/riesz_s1_d50_n256.txt,Riesz s=1,50,,256,256,2.2e-16,Gaussian bench,23155.11235682125
+riesz/riesz_s1_d50_n512.txt,Riesz s=1,50,,512,512,3.3e-16,Gaussian bench,92999.55637689278
+riesz/riesz_s1_d50_n1024.txt,Riesz s=1,50,,1024,1024,3.3e-16,Gaussian bench,372783.1776682995
+riesz/riesz_s1_d50_n2048.txt,Riesz s=1,50,,2048,2048,3.3e-16,Gaussian bench,1492758.6550539099
+projective_riesz/projriesz_s1_d3_n10.txt,projective Riesz s=1 (lines),3,,10,10,1.1e-16,color transfer,107.76105189337301
+projective_riesz/projriesz_s1_d3_n21.txt,projective Riesz s=1 (lines),3,,21,21,2.2e-16,color transfer,542.6498946533749
+projective_riesz/projriesz_s1_d3_n25.txt,projective Riesz s=1 (lines),3,,25,25,1.1e-16,color transfer,786.8839225378492
+projective_riesz/projriesz_s1_d3_n30.txt,projective Riesz s=1 (lines),3,,30,30,2.2e-16,color transfer,1157.191874408995
+projective_riesz/projriesz_s1_d3_n100.txt,projective Riesz s=1 (lines),3,,100,100,2.2e-16,color transfer,14146.393575729904
+projective_riesz/projriesz_s1_d3_n128.txt,projective Riesz s=1 (lines),3,,128,128,2.2e-16,Gaussian bench and ShapeNet,23474.56862819942
+projective_riesz/projriesz_s1_d3_n256.txt,projective Riesz s=1 (lines),3,,256,256,2.2e-16,Gaussian bench and ShapeNet,96546.14288166314
+projective_riesz/projriesz_s1_d3_n512.txt,projective Riesz s=1 (lines),3,,512,512,2.2e-16,Gaussian bench and ShapeNet,393675.41699198104
+projective_riesz/projriesz_s1_d3_n1024.txt,projective Riesz s=1 (lines),3,,1024,1024,2.2e-16,Gaussian bench and ShapeNet,1595894.5996677917
+projective_riesz/projriesz_s1_d3_n2048.txt,projective Riesz s=1 (lines),3,,2048,2048,2.2e-16,Gaussian bench and ShapeNet; sampled-setting reference (control variate),6443557.953833448
+projective_riesz/projriesz_s1_d4_n128.txt,projective Riesz s=1 (lines),4,,128,128,2.2e-16,Gaussian bench,19996.333518090563
+projective_riesz/projriesz_s1_d4_n256.txt,projective Riesz s=1 (lines),4,,256,256,3.3e-16,Gaussian bench,81263.39952901128
+projective_riesz/projriesz_s1_d4_n512.txt,projective Riesz s=1 (lines),4,,512,512,2.2e-16,Gaussian bench,328279.1498488969
+projective_riesz/projriesz_s1_d4_n1024.txt,projective Riesz s=1 (lines),4,,1024,1024,2.2e-16,Gaussian bench,1321240.1682540425
+projective_riesz/projriesz_s1_d4_n2048.txt,projective Riesz s=1 (lines),4,,2048,2048,2.2e-16,Gaussian bench; sampled-setting reference (control variate),5305453.293984693
+projective_riesz/projriesz_s1_d5_n128.txt,projective Riesz s=1 (lines),5,,128,128,2.2e-16,Gaussian bench,18739.158135920414
+projective_riesz/projriesz_s1_d5_n256.txt,projective Riesz s=1 (lines),5,,256,256,2.2e-16,Gaussian bench,75863.90211727865
+projective_riesz/projriesz_s1_d5_n512.txt,projective Riesz s=1 (lines),5,,512,512,2.2e-16,Gaussian bench,305629.46122038784
+projective_riesz/projriesz_s1_d5_n1024.txt,projective Riesz s=1 (lines),5,,1024,1024,2.2e-16,Gaussian bench,1227698.0878399038
+projective_riesz/projriesz_s1_d5_n2048.txt,projective Riesz s=1 (lines),5,,2048,2048,2.2e-16,Gaussian bench; sampled-setting reference (control variate),4923145.621853644
+projective_riesz/projriesz_s1_d7_n128.txt,projective Riesz s=1 (lines),7,,128,128,2.2e-16,Gaussian bench,17713.64897721449
+projective_riesz/projriesz_s1_d7_n256.txt,projective Riesz s=1 (lines),7,,256,256,2.2e-16,Gaussian bench,71519.15166348874
+projective_riesz/projriesz_s1_d7_n512.txt,projective Riesz s=1 (lines),7,,512,512,2.2e-16,Gaussian bench,287584.7731586154
+projective_riesz/projriesz_s1_d7_n1024.txt,projective Riesz s=1 (lines),7,,1024,1024,2.2e-16,Gaussian bench,1153726.5654397449
+projective_riesz/projriesz_s1_d7_n2048.txt,projective Riesz s=1 (lines),7,,2048,2048,3.3e-16,Gaussian bench; sampled-setting reference (control variate); closed-form reference,4622569.87649099
+projective_riesz/projriesz_s1_d8_n128.txt,projective Riesz s=1 (lines),8,,128,128,2.2e-16,Gaussian bench,17453.019770959723
+projective_riesz/projriesz_s1_d8_n256.txt,projective Riesz s=1 (lines),8,,256,256,2.2e-16,Gaussian bench,70441.25677650521
+projective_riesz/projriesz_s1_d8_n512.txt,projective Riesz s=1 (lines),8,,512,512,2.2e-16,Gaussian bench,283109.928002491
+projective_riesz/projriesz_s1_d8_n1024.txt,projective Riesz s=1 (lines),8,,1024,1024,2.2e-16,Gaussian bench,1135491.50849834
+projective_riesz/projriesz_s1_d8_n2048.txt,projective Riesz s=1 (lines),8,,2048,2048,2.2e-16,Gaussian bench; sampled-setting reference (control variate); closed-form reference,4548697.109095887
+projective_riesz/projriesz_s1_d20_n128.txt,projective Riesz s=1 (lines),20,,128,128,2.2e-16,Gaussian bench,16616.629172647252
+projective_riesz/projriesz_s1_d20_n256.txt,projective Riesz s=1 (lines),20,,256,256,2.2e-16,Gaussian bench,66876.61668205637
+projective_riesz/projriesz_s1_d20_n512.txt,projective Riesz s=1 (lines),20,,512,512,3.3e-16,Gaussian bench,268464.46197543666
+projective_riesz/projriesz_s1_d20_n1024.txt,projective Riesz s=1 (lines),20,,1024,1024,3.3e-16,Gaussian bench,1075886.4059239796
+projective_riesz/projriesz_s1_d20_n2048.txt,projective Riesz s=1 (lines),20,,2048,2048,3.3e-16,Gaussian bench; sampled-setting reference (control variate); closed-form reference,4307701.724330477
+projective_riesz/projriesz_s1_d50_n128.txt,projective Riesz s=1 (lines),50,,128,128,2.2e-16,Gaussian bench,16356.887034389545
+projective_riesz/projriesz_s1_d50_n256.txt,projective Riesz s=1 (lines),50,,256,256,2.2e-16,Gaussian bench,65815.39217423977
+projective_riesz/projriesz_s1_d50_n512.txt,projective Riesz s=1 (lines),50,,512,512,2.2e-16,Gaussian bench,264044.1915559637
+projective_riesz/projriesz_s1_d50_n1024.txt,projective Riesz s=1 (lines),50,,1024,1024,3.3e-16,Gaussian bench,1057768.892188685
+projective_riesz/projriesz_s1_d50_n2048.txt,projective Riesz s=1 (lines),50,,2048,2048,3.3e-16,Gaussian bench; sampled-setting reference (control variate),4234399.824995374

@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Color transfer ($L = 25$ directions per iteration): $W_2^2$ between the final and the target palettes after 1000 iterations, over 500 runs per method (mean $\pm$ standard error, standard deviation, median, minimum and maximum). Lower is better; the best mean is in bold.}
+\label{tab:style_transfer_L25}
+\begin{tabular}{lrcrrrr}
+\toprule
+Method & Dir. & Mean $\pm$ s.e. & Std & Median & Min & Max \\
+\midrule
+MC (SW) & 25 & $1.444 \pm 0.020$ & 0.443 & 1.393 & 0.516 & 3.047 \\
+Riesz & 25 & $\mathbf{1.304 \pm 0.018}$ & 0.411 & 1.240 & 0.512 & 3.034 \\
+Proj. Riesz & 25 & $1.367 \pm 0.020$ & 0.445 & 1.330 & 0.402 & 3.026 \\
+Orthonormal & 25 & $1.411 \pm 0.020$ & 0.454 & 1.371 & 0.340 & 3.872 \\
+5-design & 20 & $1.470 \pm 0.019$ & 0.433 & 1.428 & 0.509 & 3.157 \\
+Lebedev & 25 & $1.355 \pm 0.020$ & 0.448 & 1.277 & 0.486 & 3.201 \\
+Spiral & 25 & $1.335 \pm 0.020$ & 0.440 & 1.279 & 0.381 & 2.993 \\
+\bottomrule
+\end{tabular}
+\end{table}

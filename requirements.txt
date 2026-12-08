@@ -1,0 +1,7 @@
+# Versions used for the paper's results (Python 3.14)
+numpy>=2.0            # 2.4.3
+scipy>=1.15           # 1.17.1; >= 1.15 for scipy.integrate.lebedev_rule and scipy.special.sph_harm_y
+matplotlib>=3.8       # 3.10.8
+scikit-learn>=1.5     # 1.8.0  (MNIST bench, style transfer)
+POT>=0.9              # 0.9.7  (style transfer: exact W_2^2 between palettes)
+Pillow>=10            # 12.1.1 (style transfer)

@@ -1,0 +1,6 @@
+# Rebuilt by the code, or read from points/ (see README, "Caching")
+cache/
+# Style-transfer runs in progress (merged into results/style_transfer/ when done)
+results/style_transfer/parts/
+__pycache__/
+*.pyc
